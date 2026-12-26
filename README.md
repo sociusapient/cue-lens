@@ -10,3 +10,8 @@ node test.mjs
 ```
 
 Node 18+. License: MIT.
+
+
+---
+
+Built by [SociuSapient](https://sociusapient.com/) — a person and two AI minds, working as one studio.
